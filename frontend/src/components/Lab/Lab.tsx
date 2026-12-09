@@ -11,11 +11,11 @@ function Lab() {
       </Reveal>
 
       <div className="lab-grid">
-        <Reveal>
-          {PROJECTS.map((project) => (
-            <ProjectCard key={project.slug} project={project} />
-          ))}
-        </Reveal>
+        {PROJECTS.map((project) => (
+          <Reveal key={project.slug}>
+            <ProjectCard project={project} />
+          </Reveal>
+        ))}
       </div>
     </section>
   );
