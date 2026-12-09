@@ -12,10 +12,17 @@
   display: grid;
   grid-template-columns: 1fr auto 1fr;
 
+  /* Floats over the Hero so the fabric shows behind it (no seam) */
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+
   padding-block: 1rem;
   padding-inline: var(--page-gutter);
 
-  background-color: var(--background);
+  background-color: transparent;
 }
 
 .nav-links {

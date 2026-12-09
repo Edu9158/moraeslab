@@ -1,0 +1,7 @@
+.lab {
+  background-color: var(--background);
+  color: var(--primary);
+
+  padding-block: 5rem;
+  padding-inline: var(--page-gutter);
+}

@@ -14,7 +14,7 @@ const TECHS = [
 
 function About() {
   return (
-    <section id="about" className="about">
+    <section id="about" className="about bg-trails fade-out-on-scroll">
       <Reveal direction="left">
         <p className="about-eyebrow">about me</p>
         <h2 className="about-title">
