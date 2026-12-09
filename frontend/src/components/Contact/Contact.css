@@ -1,0 +1,100 @@
+/* ---------- Section ---------- */
+
+.contact {
+  background-color: var(--background);
+  color: var(--primary);
+
+  padding-block: 5rem 6rem;
+  padding-inline: var(--page-gutter);
+}
+
+.contact-eyebrow {
+  color: var(--accent);
+  font-size: 0.9rem;
+  letter-spacing: 0.2rem;
+  font-weight: 600;
+  margin-bottom: 0.9rem;
+  text-transform: uppercase;
+}
+
+.contact-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  margin-bottom: 1rem;
+}
+
+.contact-subtitle {
+  max-width: 36rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: color-mix(in srgb, var(--primary) 75%, transparent);
+  margin-bottom: 2.5rem;
+}
+
+/* ---------- Channels ---------- */
+
+.contact-channels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+}
+
+.contact-channel {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+
+  padding: 1.5rem 1.75rem;
+  border-radius: 1.5rem;
+  background-color: color-mix(in srgb, white 55%, transparent);
+  border: 1px solid color-mix(in srgb, var(--primary) 12%, transparent);
+  backdrop-filter: blur(6px);
+
+  color: var(--primary);
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.contact-channel:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  box-shadow: 0 14px 32px -12px
+    color-mix(in srgb, var(--primary) 30%, transparent);
+}
+
+.contact-channel-icon {
+  flex-shrink: 0;
+}
+
+.contact-channel-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex: 1;
+}
+
+.contact-channel-label {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.contact-channel-handle {
+  color: color-mix(in srgb, var(--primary) 65%, transparent);
+}
+
+.contact-channel-arrow {
+  flex-shrink: 0;
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease;
+}
+
+.contact-channel:hover .contact-channel-arrow {
+  color: var(--accent);
+  transform: translate(3px, -3px);
+}

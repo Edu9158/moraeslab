@@ -6,6 +6,12 @@ export type Project = {
   tags: string[];
 };
 
+export const STATUS_LABELS: Record<Project['status'], string> = {
+  completed: 'Completed',
+  'in-progress': 'In progress',
+  concept: 'Concept',
+};
+
 export const PROJECTS: Project[] = [
   {
     slug: 'pacman',

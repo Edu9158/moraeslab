@@ -49,3 +49,27 @@
   display: flex;
   gap: 1rem;
 }
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    min-height: auto;
+    padding-block: 7rem 4rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.75rem, 11vw, 4rem);
+  }
+
+  .hero-img {
+    justify-self: center;
+    width: min(100%, 320px);
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+}

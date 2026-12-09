@@ -1,0 +1,130 @@
+/* ---------- Section ---------- */
+
+.certifications {
+  background-color: var(--primary);
+  color: var(--background);
+
+  padding-block: 5rem;
+  padding-inline: var(--page-gutter);
+}
+
+.certifications-eyebrow {
+  color: var(--accent);
+  font-size: 0.9rem;
+  letter-spacing: 0.2rem;
+  font-weight: 600;
+  margin-bottom: 0.9rem;
+  text-transform: uppercase;
+}
+
+.certifications-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  margin-bottom: 2.5rem;
+}
+
+/* ---------- List ---------- */
+
+.certifications-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.certification {
+  display: grid;
+  grid-template-columns: 11rem 1fr auto;
+  align-items: start;
+  gap: 1.5rem;
+
+  background-color: color-mix(in srgb, var(--background) 6%, transparent);
+  border: 1px solid color-mix(in srgb, var(--background) 14%, transparent);
+  border-radius: 1.5rem;
+  padding: 1.5rem 1.75rem;
+
+  transition: border-color 0.25s ease;
+}
+
+.certification:hover {
+  border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+}
+
+.certification-period {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  white-space: nowrap;
+  color: var(--accent);
+  line-height: 1.2;
+}
+
+.certification-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.certification-issuer {
+  color: color-mix(in srgb, var(--background) 70%, transparent);
+  margin-bottom: 1rem;
+}
+
+.certification-link {
+  display: flex;
+  padding: 0.5rem;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--background) 25%, transparent);
+  color: var(--background);
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.certification-link:hover {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* ---------- Skills ---------- */
+
+.certification-skills {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.certification-skills li {
+  border: 1px solid color-mix(in srgb, var(--background) 30%, transparent);
+  border-radius: 999px;
+
+  padding: 0.3rem 0.85rem;
+  font-size: 0.85rem;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 600px) {
+  .certification {
+    grid-template-columns: 1fr auto;
+    gap: 0.75rem 1rem;
+    padding: 1.25rem;
+  }
+
+  .certification-period {
+    font-size: 1.25rem;
+  }
+
+  .certification-body {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  @supports (animation-timeline: view()) {
+    .reveal--right {
+      animation-range: entry 0% entry 100%;
+    }
+  }
+}

@@ -6,13 +6,22 @@ import Reveal from '../Reveal/Reveal';
 function Lab() {
   return (
     <section id="lab" className="lab bg-fabric">
-      <Reveal direction="left">
-        <h2>welcome to the restricted experimental area</h2>
+      <Reveal variant="heading">
+        <p className="lab-eyebrow">the lab</p>
+        <h2 className="lab-title">
+          Welcome to the restricted{' '}
+          <span className="highlight">experimental</span> area.
+        </h2>
       </Reveal>
 
       <div className="lab-grid">
-        {PROJECTS.map((project) => (
-          <Reveal key={project.slug}>
+        {PROJECTS.map((project, index) => (
+          <Reveal
+            key={project.slug}
+            variant="tilt"
+            index={index}
+            className="lab-grid-item"
+          >
             <ProjectCard project={project} />
           </Reveal>
         ))}

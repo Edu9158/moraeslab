@@ -1,4 +1,5 @@
-import type { Project } from '../../data/projects';
+import './ProjectCard.css';
+import { STATUS_LABELS, type Project } from '../../data/projects';
 
 type ProjectCardProps = {
   project: Project;
@@ -7,13 +8,17 @@ type ProjectCardProps = {
 function ProjectCard({ project }: ProjectCardProps) {
   return (
     <article className="project-card">
-      <h3>{project.title}</h3>
+      <span
+        className={`project-card-status project-card-status--${project.status}`}
+      >
+        {STATUS_LABELS[project.status]}
+      </span>
 
-      <p>{project.status}</p>
+      <h3 className="project-card-title">{project.title}</h3>
 
-      <p>{project.description}</p>
+      <p className="project-card-description">{project.description}</p>
 
-      <ul>
+      <ul className="project-card-tags">
         {project.tags.map((tag) => (
           <li key={tag}>{tag}</li>
         ))}

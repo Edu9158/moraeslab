@@ -2,17 +2,28 @@ import Navbar from './components/Navbar/Navbar';
 import Hero from './components/Hero/Hero';
 import About from './components/About/About';
 import Lab from './components/Lab/Lab';
+import Certifications from './components/Certifications/Certifications';
+import Contact from './components/Contact/Contact';
+import Footer from './components/Footer/Footer';
 
 function App() {
   return (
     <>
       <Navbar />
 
-      <Hero />
+      <main>
+        <Hero />
 
-      <About />
+        <About />
 
-      <Lab />
+        <Lab />
+
+        <Certifications />
+
+        <Contact />
+      </main>
+
+      <Footer />
     </>
   );
 }
