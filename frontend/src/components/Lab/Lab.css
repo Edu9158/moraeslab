@@ -1,0 +1,36 @@
+/* ---------- Section ---------- */
+
+.lab {
+  background-color: var(--background);
+  color: var(--primary);
+
+  padding-block: 5rem;
+  padding-inline: var(--page-gutter);
+}
+
+.lab-eyebrow {
+  color: var(--accent);
+  font-size: 0.9rem;
+  letter-spacing: 0.2rem;
+  font-weight: 600;
+  margin-bottom: 0.9rem;
+  text-transform: uppercase;
+}
+
+.lab-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  margin-bottom: 2.5rem;
+}
+
+/* ---------- Grid ---------- */
+
+.lab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+}
+
+.lab-grid-item {
+  display: flex;
+}

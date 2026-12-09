@@ -1,0 +1,77 @@
+/* ---------- Footer ---------- */
+
+.footer {
+  background-color: var(--primary);
+  color: var(--background);
+
+  padding-block: 3.5rem 2rem;
+  padding-inline: var(--page-gutter);
+}
+
+.footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: var(--accent);
+}
+
+/* ---------- Top ---------- */
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+
+  padding-bottom: 2rem;
+  border-bottom: 1px solid
+    color-mix(in srgb, var(--background) 14%, transparent);
+}
+
+.footer-logo {
+  font-family: var(--font-accent);
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.footer-tagline {
+  margin-top: 0.4rem;
+  color: color-mix(in srgb, var(--background) 65%, transparent);
+}
+
+.footer-nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.75rem;
+}
+
+.footer-social {
+  display: flex;
+  gap: 1rem;
+}
+
+/* ---------- Bottom ---------- */
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+
+  padding-top: 1.5rem;
+  font-size: 0.9rem;
+  color: color-mix(in srgb, var(--background) 60%, transparent);
+}
+
+.footer-top-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}

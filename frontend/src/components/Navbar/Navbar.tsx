@@ -1,25 +1,38 @@
+import { useState } from 'react';
 import { FaGithub } from 'react-icons/fa';
+import { FiMenu, FiX } from 'react-icons/fi';
 import './Navbar.css';
 import { LINKS } from '../../config/links';
+import { NAV_ITEMS } from '../../config/navigation';
 
 function Navbar() {
-  return (
-    <nav className="navbar">
-      <div className="logo">MoraesLab</div>
+  const [isOpen, setIsOpen] = useState(false);
 
-      <ul className="nav-links">
-        <li>
-          <a href="#">Home</a>
-        </li>
-        <li>
-          <a href="#">About</a>
-        </li>
-        <li>
-          <a href="#">Lab</a>
-        </li>
-        <li>
-          <a href="#">Contact</a>
-        </li>
+  return (
+    <nav className={`navbar ${isOpen ? 'navbar--open' : ''}`}>
+      <a href="#home" className="navbar-logo">
+        MoraesLab
+      </a>
+
+      <button
+        type="button"
+        className="navbar-toggle"
+        aria-label={isOpen ? 'Close menu' : 'Open menu'}
+        aria-expanded={isOpen}
+        aria-controls="nav-links"
+        onClick={() => setIsOpen((open) => !open)}
+      >
+        {isOpen ? <FiX size={26} /> : <FiMenu size={26} />}
+      </button>
+
+      <ul id="nav-links" className="nav-links">
+        {NAV_ITEMS.map((item) => (
+          <li key={item.href}>
+            <a href={item.href} onClick={() => setIsOpen(false)}>
+              {item.label}
+            </a>
+          </li>
+        ))}
       </ul>
 
       <a
@@ -27,7 +40,7 @@ function Navbar() {
         target="_blank"
         rel="noopener noreferrer"
         className="navbar-action"
-        aria-label="GitHub Repository"
+        aria-label="GitHub profile"
       >
         <FaGithub size={26} />
       </a>

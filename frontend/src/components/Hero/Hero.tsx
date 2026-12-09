@@ -4,7 +4,7 @@ import Logo from '../Logo/Logo';
 
 function Hero() {
   return (
-    <section className="hero">
+    <section id="home" className="hero bg-fabric">
       <div className="hero-content fade-out-on-scroll">
         <p className="hero-eyebrow">PHYSICS · SOFTWARE · EXPERIMENTS</p>
 
