@@ -4,3 +4,8 @@ GET {{MoraesLab.Api_HostAddress}}/api/health
 Accept: application/json
 
 ###
+
+GET {{MoraesLab.Api_HostAddress}}/api/projects
+Accept: application/json
+
+###
